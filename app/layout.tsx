@@ -2,7 +2,7 @@ import '@fontsource-variable/manrope/index.css'
 import './style.css'
 import Link from './link'
 const publicName = process.env.NEXT_PUBLIC_DEVELOPER_NAME?.trim() || 'Portfolio'
-export const metadata={title:publicName + ' — Selected work',description:'Explore VELORA and NEXORA, two interactive web projects.'}
+export const metadata={title:publicName + ' — Selected work',description:'Explore VELORA, NEXORA and FORMA, three independent web projects.'}
 export default function Layout({children}:{children:React.ReactNode}){
  const contact=process.env.NEXT_PUBLIC_CONTACT_URL
  return <html lang="en"><body>
@@ -24,4 +24,5 @@ export default function Layout({children}:{children:React.ReactNode}){
  </footer>
  </body></html>
 }
+
 

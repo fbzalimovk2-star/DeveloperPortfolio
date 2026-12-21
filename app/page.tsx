@@ -1,3 +1,4 @@
+import {FormaCard} from './forma-card'
 import Link from './link'
 import {projects,asset} from './projects'
 import {Reveal} from './motion'
@@ -7,12 +8,12 @@ export default function Home(){
   <section className="hero">
    <h1><span>Building digital</span> <span>products<em>.</em></span></h1>
    <div className="intro">
-    <p>I’m a web developer building storefronts and analytics tools with React and TypeScript.</p>
+    <p>I’m a web developer building storefronts, analytics tools and interactive websites with React and TypeScript.</p>
     <a className="action" href="#work">Explore the work <span aria-hidden>↓</span></a>
    </div>
   </section>
   <section id="work">
-   <h2 className="label">Selected work · Independent demos</h2>
+   <h2 className="label">Selected work</h2>
    <div className="grid gap-12 md:gap-[3vw] md:grid-cols-[1.16fr_1fr]">
     {projects.map((p,i)=><article key={p.slug}><Reveal>
      <Link className="card" href={'/'+p.slug+'/'}>
@@ -26,6 +27,7 @@ export default function Home(){
       <a className="action" href={'https://fbzalimovk2-star.github.io/'+p.name+'/'} aria-label={p.name+' live demo'}>Live demo <span aria-hidden>↗</span></a>
      </div>
     </Reveal></article>)}
+    <FormaCard/>
    </div>
   </section>
   <section id="about">
@@ -40,3 +42,4 @@ export default function Home(){
   </section>
  </>
 }
+

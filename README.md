@@ -39,3 +39,7 @@ Pushes and tags do not trigger deployment. Only out/ is uploaded as a Pages arti
 NEXT_PUBLIC_DEVELOPER_NAME overrides the public label. NEXT_PUBLIC_CONTACT_URL enables an optional approved contact link. Set these in .env.local for local use or in the workflow build environment for Pages. Rebuild after changes. All NEXT_PUBLIC values are public. Never use them for credentials.
 
 The project text lives in app/projects.ts. Screenshots come from [VELORA](https://github.com/fbzalimovk2-star/VELORA/tree/main/docs/screenshots) and [NEXORA](https://github.com/fbzalimovk2-star/NEXORA/tree/main/docs/screenshots).
+
+## FORMA
+
+The independent architecture concept uses AI-assisted development and ImageGen architectural views. The four WebP screenshots in public/forma are converted from [the original site captures](https://github.com/fbzalimovk2-star/FORMA/tree/main/docs). Check /forma/ alongside the other routes.
