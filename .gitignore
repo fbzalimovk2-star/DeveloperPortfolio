@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env*
+public/*.webp
+next-env.d.ts
+*.tsbuildinfo
+
+*.log
+*.pem
+*.key
+.npmrc
+AGENTS.md
