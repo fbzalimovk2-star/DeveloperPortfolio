@@ -26,8 +26,8 @@ export function FormaCard(){
     <div className="frame"><Screen view="home"/></div>
    </Link>
    <div>
-    <p className="label">Independent concept project</p>
-    <p className="summary">Explore five imagined buildings through a scrolling gallery, from the limestone walls of Casa Calma to the lake views at Villa Serra.</p>
+
+    <p className="summary">Explore five imagined buildings in a scrolling gallery for a fictional architecture studio.</p>
     <p className="stack">Next.js · TypeScript · GSAP · Lenis</p>
     <div className="actions">
      <Link className="action" href="/forma/" aria-label="FORMA case study">Case study <span aria-hidden>→</span></Link>

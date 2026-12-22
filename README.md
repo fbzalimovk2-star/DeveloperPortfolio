@@ -43,3 +43,7 @@ The project text lives in app/projects.ts. Screenshots come from [VELORA](https:
 ## FORMA
 
 The independent architecture concept uses AI-assisted development and ImageGen architectural views. The four WebP screenshots in public/forma are converted from [the original site captures](https://github.com/fbzalimovk2-star/FORMA/tree/main/docs). Check /forma/ alongside the other routes.
+
+## ATLAS
+
+The [ATLAS reader](https://github.com/fbzalimovk2-star/ATLAS) case study uses four WebP captures from the [public demo](https://fbzalimovk2-star.github.io/ATLAS/). Verify /atlas/ and both external links after deployment.

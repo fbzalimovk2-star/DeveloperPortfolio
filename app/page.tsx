@@ -28,6 +28,18 @@ export default function Home(){
      </div>
     </Reveal></article>)}
     <FormaCard/>
+    <article className="atlas-card"><Reveal>
+     <Link className="card" href="/atlas/">
+      <div className="title"><h3>ATLAS</h3><span>Language learning</span><b aria-hidden>↗</b></div>
+      <div className="frame"><img src={asset('atlas/library')} alt="Five illustrated language editions on the ATLAS bookshelf" width="1440" height="900" loading="lazy"/></div>
+     </Link>
+     <p className="summary">Listen to illustrated conversations in five languages, rebuild sentences and save words for review.</p>
+     <p className="stack">Next.js · TypeScript · GSAP · Motion</p>
+     <div className="actions">
+      <Link className="action" href="/atlas/" aria-label="ATLAS case study">Case study <span aria-hidden>→</span></Link>
+      <a className="action" href="https://fbzalimovk2-star.github.io/ATLAS/" aria-label="ATLAS live demo">Live demo <span aria-hidden>↗</span></a>
+     </div>
+    </Reveal></article>
    </div>
   </section>
   <section id="about">
@@ -42,4 +54,3 @@ export default function Home(){
   </section>
  </>
 }
-

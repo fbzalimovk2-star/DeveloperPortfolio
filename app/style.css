@@ -99,16 +99,11 @@ header,footer{gap:16px}
 header{height:auto;min-height:76px;padding:12px 0}
 @media(max-width:767px){header{min-height:70px}.sources{gap:12px}}
 
-.forma-card{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:24px}
-.forma-grid{display:grid;grid-template-columns:1.16fr 1fr;gap:3vw;align-items:center}
 .forma-grid .frame{background:#d9d9ce}
-.forma-grid .summary{max-width:32ch;font-size:clamp(20px,2vw,36px);letter-spacing:-.045em}
-.forma-study .forma-pair{display:grid;grid-template-columns:3.46fr 1fr;align-items:start;gap:2vw}
-.forma-pair figcaption{grid-column:1/-1;margin:0}
+.atlas-card .frame{background:#e5d8c4}
+:is(.forma-pair,.atlas-pair){display:grid;grid-template-columns:3.46fr 1fr;align-items:start;gap:2vw}
+:is(.forma-pair,.atlas-pair) figcaption{grid-column:1/-1;margin:0}
 @media(max-width:767px){
- .forma-grid{grid-template-columns:1fr;gap:18px}
- .forma-grid .label{margin:0}
- .forma-grid .summary{font-size:18px}
- .forma-study .forma-pair{grid-template-columns:1fr;gap:16px}
- .forma-pair img:nth-child(2){width:60%;margin:auto}
+ :is(.forma-pair,.atlas-pair){grid-template-columns:1fr;gap:16px}
+ :is(.forma-pair,.atlas-pair) img:nth-child(2){width:60%;margin:auto}
 }
