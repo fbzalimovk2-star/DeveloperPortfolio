@@ -1,3 +1,4 @@
+import {MaisonCard} from './maison-card'
 import {FormaCard} from './forma-card'
 import Link from './link'
 import {projects,asset} from './projects'
@@ -40,6 +41,7 @@ export default function Home(){
       <a className="action" href="https://fbzalimovk2-star.github.io/ATLAS/" aria-label="ATLAS live demo">Live demo <span aria-hidden>↗</span></a>
      </div>
     </Reveal></article>
+    <MaisonCard/>
    </div>
   </section>
   <section id="about">

@@ -26,7 +26,7 @@ function check(link, from) {
     for (const [,src] of text.matchAll(/url\(["']?([^"')]+)["']?\)/g)) if (!src.startsWith('data:')) check(src,url)
   }
 }
-for(const route of ['/','/velora/','/nexora/','/forma/','/atlas/']) check(base+route,origin)
+for(const route of ['/','/velora/','/nexora/','/forma/','/atlas/','/maison/']) check(base+route,origin)
 console.log(files.size,'local files verified', [...external])
 if(process.argv.includes('--online')) for(const href of external){
   const response = await fetch(href,{signal:AbortSignal.timeout(15000)})

@@ -47,3 +47,7 @@ The independent architecture concept uses AI-assisted development and ImageGen a
 ## ATLAS
 
 The [ATLAS reader](https://github.com/fbzalimovk2-star/ATLAS) case study uses four WebP captures from the [public demo](https://fbzalimovk2-star.github.io/ATLAS/). Verify /atlas/ and both external links after deployment.
+
+## MAISON
+
+The independent fictional restaurant case study uses browser captures from the [public site](https://fbzalimovk2-star.github.io/MAISON/). See the [source and production notes](https://github.com/fbzalimovk2-star/MAISON) for generated imagery, simulated reservations and cross-browser tests. Verify /maison/ after deployment.

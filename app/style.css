@@ -107,3 +107,16 @@ header{height:auto;min-height:76px;padding:12px 0}
  :is(.forma-pair,.atlas-pair){grid-template-columns:1fr;gap:16px}
  :is(.forma-pair,.atlas-pair) img:nth-child(2){width:60%;margin:auto}
 }
+
+.maison-card{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:24px}
+.maison-row{display:grid;grid-template-columns:1.16fr 1fr;align-items:center;gap:3vw}
+.maison-row .frame{background:#dfd1c1}
+.maison-title{font-size:clamp(26px,3vw,58px);letter-spacing:-.06em;line-height:1.1;margin-top:20px}
+.maison-pair,.maison-room{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:2vw}
+.maison-room{grid-template-columns:3.46fr 1fr}
+.maison-study figcaption{grid-column:1/-1;margin:8px 0 0}
+@media(max-width:767px){
+ .maison-row,.maison-pair,.maison-room{grid-template-columns:1fr;gap:18px}
+ .maison-row .label{margin:0}
+ .maison-room img:nth-child(2){width:60%;margin:auto}
+}
