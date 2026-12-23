@@ -1,0 +1,60 @@
+[
+  {
+    "slug": "atlas",
+    "category": "Language learning",
+    "title": "A world of words",
+    "image": "atlas/library",
+    "alt": "Five illustrated volumes in the ATLAS language reader",
+    "summary": "Listen to a conversation, rebuild a sentence and save unfamiliar words for review.",
+    "stack": "Next.js · GSAP · Motion",
+    "kind": "Independent educational concept",
+    "credits": "AI-assisted development. ImageGen illustrations and synthesized dialogue and vocabulary audio.",
+    "clip": "A waveform follows the English dialogue. French translations appear while the conversation continues."
+  },
+  {
+    "slug": "forma",
+    "category": "Architecture studio",
+    "title": "Architecture in Sequence",
+    "image": "forma/home",
+    "alt": "Casa Calma beneath the FORMA wordmark",
+    "summary": "Move through five imagined buildings in a gallery that carries each image into its project page.",
+    "stack": "Next.js · GSAP · Lenis",
+    "kind": "Fictional architecture studio",
+    "credits": "AI-assisted development. ImageGen produced the architectural views of five fictional buildings.",
+    "clip": "The gallery switches from Casa Calma to Villa Serra. Opening the project carries the photograph into the detail view."
+  },
+  {
+    "slug": "maison",
+    "category": "Restaurant concept",
+    "title": "A Table for Every Season",
+    "image": "maison/home",
+    "alt": "Roast pear in window light on the autumn menu",
+    "summary": "Follow the window shadow across four seasonal menus and compare raw ingredients with twelve finished dishes.",
+    "stack": "Astro · TypeScript · GSAP",
+    "kind": "Fictional restaurant · Simulated booking",
+    "credits": "AI-assisted design and development. ImageGen produced the food and interior imagery. Reservations are simulated.",
+    "clip": "A diagonal shadow passes over the same table as autumn changes to spring, summer, winter and back to autumn."
+  },
+  {
+    "slug": "nexora",
+    "category": "Subscription analytics",
+    "title": "Subscription analytics",
+    "image": "overview",
+    "alt": "Subscription revenue and customer trends in NEXORA",
+    "summary": "Trace a change in recurring revenue to the customer activity behind it.",
+    "stack": "Next.js · TypeScript · Recharts",
+    "kind": "Independent concept project",
+    "credits": "Developed with AI assistance through OpenAI Codex. Charts use Recharts. Other asset origins are undocumented. All companies and figures are fictional."
+  },
+  {
+    "slug": "velora",
+    "category": "Multi-brand marketplace",
+    "title": "Multi-brand marketplace",
+    "image": "storefront",
+    "alt": "Autumn Edit collection in the VELORA storefront",
+    "summary": "Follow one order from a shopper’s bag to a seller’s queue and back to the customer timeline.",
+    "stack": "Next.js · TypeScript · Motion",
+    "kind": "Independent concept project",
+    "credits": "Developed with AI assistance through OpenAI Codex. The origin of the product photography is undocumented. Orders are simulated."
+  }
+]

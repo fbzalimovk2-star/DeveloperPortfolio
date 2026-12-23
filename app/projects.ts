@@ -1,5 +1,21 @@
-export const projects=[
- {slug:'velora',name:'VELORA',category:'Multi-brand marketplace',image:'storefront',detail:'seller',alt:'Autumn Edit collection on the VELORA storefront',caption:'Seller workspace for the Aveline brand',summary:'Follow a single order from a shopper’s bag to a seller’s queue.',features:'Choose a variant, place a simulated order and switch to the Aveline workspace. Advance the order status and return to the customer timeline to see the update. Sellers can also edit stock and publish listings.',architecture:'The storefront and seller workspace share state in the same browser. The demo starts with a seeded catalog and saves changes locally. Reset restores the original orders, listings and shopping bag.',stack:'Next.js App Router, TypeScript, Tailwind CSS, Motion, Lucide'},
- {slug:'nexora',name:'NEXORA',category:'Subscription analytics',image:'overview',detail:'analytics',alt:'NEXORA dashboard with revenue trends and subscription mix',caption:'Monthly recurring revenue and retention cohorts in light mode',summary:'Trace a change in subscription revenue back to the customers behind it.',features:'Select a date range, move between chart points with the arrow keys and press Enter to inspect the underlying activity. Save a report to revisit the same dates and metrics, or export the selection.',architecture:'Seven views use URL fragments for navigation. Overview and Analytics share a date filter. Workspace changes persist in localStorage across tabs. All three companies and their subscription records are fictional.',stack:'Next.js App Router, TypeScript, Tailwind CSS, Recharts, Motion, Lucide'}
-]
-export const asset=(name:string)=>(process.env.NEXT_PUBLIC_BASE_PATH||'')+'/'+name+'.webp'
+import type {Metadata} from 'next'
+import catalog from './catalog.json'
+
+export const projects=catalog.map(p=>({...p,name:p.slug.toUpperCase(),
+ source:'https://github.com/fbzalimovk2-star/'+p.slug.toUpperCase(),
+ demo:'https://fbzalimovk2-star.github.io/'+p.slug.toUpperCase()+'/'}))
+export const project=(slug:string)=>projects.find(p=>p.slug===slug)!
+export const prefix=process.env.NEXT_PUBLIC_BASE_PATH||''
+export const asset=(name:string)=>prefix+'/'+name+'.webp'
+export const site='https://fbzalimovk2-star.github.io/DeveloperPortfolio/'
+export const identity=process.env.NEXT_PUBLIC_DEVELOPER_NAME?.trim()||'Portfolio'
+export function pageMeta(slug='home'):Metadata{
+ const p=projects.find(item=>item.slug===slug)
+ const title=p?p.name+' — '+p.title+' | '+identity:identity+' — Frontend & creative development'
+ const description=p?.summary||'Five independent projects exploring interface design, browser animation and application state, from illustrated language lessons to commerce.'
+ const url=site+(p?slug+'/':'')
+ const images=[{url:site+'social/'+slug+'.jpg',width:1200,height:630,alt:title}]
+ return {title,description,alternates:{canonical:url},icons:{icon:prefix+'/mark.svg'},
+  openGraph:{type:'website',title,description,url,images},
+  twitter:{card:'summary_large_image',title,description,images}}
+}
