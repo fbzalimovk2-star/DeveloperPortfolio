@@ -10,7 +10,7 @@ export default function Home(){
   <section className="hero">
    <h1><span>Building digital</span> <span>products<em>.</em></span></h1>
    <div className="intro">
-    <p>I’m an independent frontend and creative developer. I combine visual design, code and motion to build interactive experiences.</p>
+    <p>I’m an independent frontend and creative developer. I combine visual design and code to build interactive sites.</p>
     <a className="action" href="#work">Explore the work <span aria-hidden>↓</span></a>
    </div>
   </section>

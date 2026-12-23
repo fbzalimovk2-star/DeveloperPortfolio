@@ -5,11 +5,15 @@ export function Shot({name,alt,lead=false,card=false}:{name:string,alt:string,le
  const phone=['atlas/saved','forma/mobile','maison/reserve'].includes(name)
  const crop=name==='flows/customer'
  const height=crop?665:name.startsWith('flows/')?944:['storefront','seller'].includes(name)?944:['overview','analytics'].includes(name)?1000:900
+ const paired=name.startsWith('flows/') || ['maison/shadow','maison/spring','maison/raw','maison/plated'].includes(name)
+ const inset=['overview','analytics','storefront','seller','forma/archive','atlas/library'].includes(name)
+ const sizes=card?'(max-width:767px) 80vw, 42vw':
+  '(max-width:767px) 91vw, '+(paired?'45vw':inset?'73vw':'90vw')
  const variants=[480,768,1080].map(w=>asset('variants/'+name.replace('/','-')+'-'+w)+' '+w+'w')
  const image=<img alt={alt} width={phone?390:crop?828:1440} height={phone?844:height}
   loading={lead?'eager':'lazy'} decoding="async"
   srcSet={phone||crop?undefined:[...variants,asset(name)+' 1440w'].join(', ')}
-  sizes={phone||crop?undefined:card?'(max-width:767px) 80vw, 42vw':'(max-width:767px) 91vw, 90vw'}
+  sizes={phone||crop?undefined:sizes}
   src={asset(name)}/>
  return card?image:<a className="zoom" href={asset(name)} aria-label={'View full size — '+alt}>{image}</a>
 }

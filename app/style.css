@@ -82,7 +82,7 @@ footer{padding-bottom:32px;font-size:14px}
 @media(max-width:767px){
  .hero{display:block;padding:30px 0}
  .hero h1{font-size:12.9vw}
- .intro{margin-top:20px;max-width:36ch}
+ .intro{margin-top:20px;max-width:355px}
  .intro p{font-size:18px}
  .intro .action{display:none}
  #work>.label{margin-bottom:16px}
